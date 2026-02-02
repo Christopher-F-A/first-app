@@ -2,6 +2,8 @@ import { useState } from "react";
 import reactLogo from "./assets/react.svg";
 import viteLogo from "/vite.svg";
 import "./App.css";
+import Title from "./components/Title";
+import List from "./components/List";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -17,6 +19,7 @@ function App() {
         </a>
       </div>
       <h1>Vite + React</h1>
+      <List />
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>count is {count}</button>
         <p>
@@ -24,7 +27,10 @@ function App() {
         </p>
       </div>
       <p className="read-the-docs">Click on the Vite and React logos to learn more</p>
-    </>
+      <Title></Title>
+      <Title></Title>
+      <Title />
+    </> // Si può scrivere con tag autoconclusivo es: <Title />, oppure <Title></Title>
   );
 }
 
