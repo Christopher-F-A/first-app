@@ -4,6 +4,8 @@ import viteLogo from "/vite.svg";
 import "./App.css";
 import Title from "./components/Title";
 import List from "./components/List";
+import SmallTitle from "./components/SmallTitle";
+import ImageComponent from "./components/ImageComponent";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -30,7 +32,10 @@ function App() {
       <Title></Title>
       <Title></Title>
       <Title />
-    </> // Si può scrivere con tag autoconclusivo es: <Title />, oppure <Title></Title>
+      <SmallTitle text="Questo è un piccolo titolo" />
+
+      <ImageComponent src="https://images.pexels.com/photos/617278/pexels-photo-617278.jpeg" alt="Gatto molto carino" />
+    </>
   );
 }
 
